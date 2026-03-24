@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frozen Jailbreak</title>
+    <style>
+        body {
+            background-color: rgba(0, 0, 0, 0.85); /* Şeffaf siyah arka plan */
+            color: white; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 20px;
+            margin-right: 50px;
+            text-align: center; /* Logoyu ve metinleri ortalamak için */
+        }
+
+        /* Yandaki Gelişmiş Kural Paneli */
+        .side-rules {
+            position: fixed;
+            right: 0;
+            top: 10%;
+            background-color: #1e1f22;
+            color: white;
+            padding: 15px;
+            width: 35px;
+            height: 250px;
+            writing-mode: vertical-rl;
+            text-align: center;
+            border-radius: 15px 0 0 15px;
+            cursor: pointer;
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            overflow: hidden;
+            border: 2px solid #5865F2;
+            z-index: 9999;
+            box-shadow: -5px 0 15px rgba(0,0,0,0.5);
+        }
+
+        .side-rules:hover {
+            width: 450px;
+            height: 80vh;
+            writing-mode: horizontal-tb;
+            overflow-y: auto;
+            text-align: left;
+        }
+
+        .side-rules h2 {
+            font-size: 18px;
+            margin: 0;
+            padding-bottom: 15px;
+            color: #5865F2;
+            border-bottom: 2px solid #5865F2;
+            text-transform: uppercase;
+        }
+
+        .rule-section {
+            display: none;
+            margin-top: 15px;
+        }
+
+        .side-rules:hover .rule-section {
+            display: block;
+        }
+
+        .rule-section h3 {
+            color: #ffaa00;
+            font-size: 16px;
+            border-left: 4px solid #ffaa00;
+            padding-left: 10px;
+            margin-top: 20px;
+        }
+
+        .rule-section p {
+            font-size: 13px;
+            line-height: 1.6;
+            margin: 5px 0;
+            border-bottom: 1px solid #333;
+        }
+
+        /* Ana İçerik Tasarımı */
+        .main-content {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        .server-logo {
+            display: block;
+            margin: 0 auto 10px auto;
+            max-width: 500px;
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(88, 101, 242, 0.3);
+        }
+
+        .rules-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .rules-list li {
+            margin-bottom: 12px;
+            padding: 8px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 5px;
+        }
+
+        .warning-text {
+            color: #ff4747;
+            font-weight: bold;
+            text-align: center;
+            margin-top: 20px;
+            font-size: 1.1em;
+        }
+
+        a { color: #5865F2; text-decoration: none; font-weight: bold; }
+        a:hover { text-decoration: underline; }
+        table { border-color: white; width: 100%; margin-top: 10px; border-collapse: collapse; text-align: center; }
+        th, td { padding: 8px; border: 1px solid white; }
+    </style>
+</head>
+<body>
+
+    <div class="side-rules">
+        <h2>Jailbreak Kuralları (Mouse Getir)</h2>
+        <div class="rule-section">
+            <h3>GENEL KURALLAR</h3>
+            <p>1) 57:00’a kadar Hücre kapısı açılmaz ise CT takımı slaylanır.</p>
+            <p>2) 57:00’a Kadar ilk af verilmek zorundadır.</p>
+            <p>3) İlk af sonrası 56:00’da portala girenler slaylanır.</p>
+            <p>4) İlk af öncesi 58:00’da portala girenler slaylanır.</p>
+            <p>5) İsyan varken AF veya FK verilemez.</p>
+            <p>6) İsyan eli godlu elden üstündür.</p>
+            <p>7) Korumalar 7 kişide bir alınmaktadır.</p>
+            <p>8) Sunucu içerisinde harici bir sunucu ismi veya ip’si taşımak yasaktır.</p>
+            <p>9) Süt alınan oyuncuların isyan hakları yoktur sona kaldıklarında lr veya isyan seçemezler.</p>
+            <p>10) Komutçu harici mikrofon basmak yasaktır.</p>
+            <p>11) Küfür eden birisine gag/ban atmak yasaktır.</p>
+            <p>12) Her türlü sunucu açığından yararlanmak yasaktır.</p>
+            <p>13) Sonakalan kişi lr seçip isyan atması yasaktır.</p>
+            <p>14) Komutçuyu ve Sunucuyu trollemek yasaktır.</p>
+            <p>15) 3. parti yazılımları kullanmak yasaktır.</p>
+            <p>16) Godlu el dışı skin takibi yasaktır.</p>
+            <p>17) Sunucu’da toxiclik yasaktır.</p>
+            <p>18) Kredi dilenmek yasaktır.</p>
+            <p>19) Tüm oyunlarda kısayol infaz sebepidir.</p>
+            <p>20) Ölü info yasaktır.</p>
+            <p>21) T hücresine herhangi bi camdan sıkmak yasaktır.</p>
+            <p>22) T oyuncuları Rush atmak zorundadır.</p>
+            <p>23) FFde model0 atmak zorunludur.</p>
+
+            <h3>YETKİLİ KURALLARI</h3>
+            <p>1) Komutçu admin olabilmek için spam atmak yasaktır.</p>
+            <p>2) Komut verirken hook, noclip kullanmak yasaktır.</p>
+            <p>3) Yetkiyi kullanarak üstünlük taslamak yasaktır.</p>
+            <p>4) Yetkiyi boş yere kullanmak yasaktır.</p>
+            <p>5) Userler ile tartışmaya girmemelidir.</p>
+
+            <h3>İSYAN ELİ KURALLARI</h3>
+            <p>1) 58:00'de komutçu yer infosunu vermek zorundadır.</p>
+            <p>2) 57:00'de portalda bulunan CT'ler slaylenir.</p>
+            <p>3) 55:00'e kadar CT takımı hayatta kalırsa, tüm T takımı ölür.</p>
+            <p>4) İsyan elinde AF verilmez.</p>
+            <p>5) CT takımı kendini oyuna kapatamaz.</p>
+            <p>6) Silah/bomba spamlamak yasaktır.</p>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <p style="text-align: center;">Frozen Jailbreak Sunucumuza Gelmek İstermisin?</p>
+        
+        <div style="text-align: center;">
+            <a href="https://discord.gg/NXXjWxvpPa" target="_blank">Frozen Jailbreak Discord Sunucumuz</a>
+            <br><br>
+            <img src="0026e15119fc508934bf836b486606ed.webp" class="server-logo" alt="Frozen Logo">
+        </div>
+        
+        <hr>
+
+        <h3 style="text-align: center; color: #5865F2;">FROZEN DISCORD KURALLARI</h3>
+        <ul class="rules-list">
+            <li><strong>1-</strong> Din, Dil, Irk Ve/Veya Cinsiyet Ayrımı İçeren Söylemler Yasaktır.</li>
+            <li><strong>2-</strong> Siyasi Ve/Veya Dini Sohbetler Başlatmak Ve/Veya İçinde Bulunmak Yasaktır.</li>
+            <li><strong>3-</strong> Her Türlü Satış & Reklam İçerikli Mesaj & Paylaşımlar Yasaktır.</li>
+            <li><strong>4-</strong> Flood, Spam, Caps Lock Açmak & Benzeri Hareketlerde Bulunmak Yasaktır.</li>
+            <li><strong>5-</strong> +18 içerikli Paylaşımlar Yasaktır.</li>
+            <li><strong>6-</strong> Aşırı Küfür Kullanımı Yasaktır.</li>
+            <li><strong>7-</strong> Kanalları Amacı Dışında Kullanılması Yasaktır.</li>
+            <li><strong>8-</strong> Üyelerin Birbirlerine Karşı Saygısızlık Yapması Yasaktır.</li>
+            <li><strong>9-</strong> Sohbette Link Paylaşmak Yasaktır.</li>
+            <li><strong>10-</strong> Yetkililerin başka jailbreak sunucularında bulunması yasaktır.</li>
+            <li><strong>11-</strong> Farklı oyuna ve/veya cs2'de farklı oyun modlarına çağırmak yasaktır.</li>
+            <li><strong>12-</strong> Farklı sunuculardan yetkililer girebilir ancak yazıştıkları fark edilirse zaman aşımı atılır</li>
+        </ul>
+
+        <p class="warning-text">** Bu Kurallara Uymayan Yetkililerin Yetkisi Çekilicektir **</p>
+        <p style="text-align: center; opacity: 0.5;">||@everyone||</p>
+
+        <hr>
+
+        <h3 style="text-align: center;">Sunucu Açık Olma Günleri</h3>
+        <table> 
+          <tr>
+            <th>Pazartesi</th><th>Salı</th><th>Çarşamba</th><th>Perşembe</th><th>Cuma</th><th>Cumartesi</th><th>Pazar</th>
+          </tr>
+          <tr> 
+            <td>7-24</td><td>7-24</td><td>7-24</td><td>7-24</td><td>7-24</td><td>7-24</td><td>7-24</td>
+          </tr> 
+        </table>
+    </div>
+
+</body>
+</html>
